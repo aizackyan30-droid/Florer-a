@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Florerías Fields</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        nav a:hover {
+            color: #4CAF50;
+        }
+        section {
+            display: none;
+            padding: 20px;
+            background-color: white;
+            margin: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Florerías Fields</h1>
+</header>
+
+<nav>
+    <a onclick="mostrar('ventas')">Ventas</a>
+    <a onclick="mostrar('inventario')">Inventario</a>
+    <a onclick="mostrar('clientes')">Clientes</a>
+    <a onclick="mostrar('reportes')">Reportes</a>
+</nav>
+
+<section id="ventas">
+    <h2>Ventas</h2>
+    <ul>
+        <li>Total de ventas del día: 90</li>
+        <li>Productos más vendidos: Rosas, Tulipanes</li>
+        <li>Ventas por sucursal: Centro 50, Norte 40</li>
+        <li>Ingresos generados: $15,000</li>
+    </ul>
+</section>
+
+<section id="inventario">
+    <h2>Inventario</h2>
+    <ul>
+        <li>Stock disponible: 200 flores</li>
+        <li>Productos agotados: Orquídeas</li>
+        <li>Entradas recientes: 50 unidades</li>
+        <li>Salidas de productos: 30 unidades</li>
+    </ul>
+</section>
+
+<section id="clientes">
+    <h2>Clientes</h2>
+    <ul>
+        <li>Clientes frecuentes: 120</li>
+        <li>Historial de compras: Últimos 30 días</li>
+        <li>Preferencias: Rosas y lirios</li>
+        <li>Nuevos clientes: 15</li>
+    </ul>
+</section>
+
+<section id="reportes">
+    <h2>Reportes</h2>
+    <ul>
+        <li>Reporte mensual: Disponible</li>
+        <li>Comparación de sucursales: Activa</li>
+        <li>Tendencias de ventas: En crecimiento</li>
+        <li>Análisis de mercado: Actualizado</li>
+    </ul>
+</section>
+
+<script>
+    function mostrar(seccion) {
+        let secciones = document.querySelectorAll("section");
+        secciones.forEach(sec => sec.style.display = "none");
+
+        document.getElementById(seccion).style.display = "block";
+    }
+</script>
+
+</body>
+</html>
